@@ -6,6 +6,24 @@ export const generatedHomeContentByLocale = {
   "zh": {
     "recentPosts": [
       {
+        "id": "impressions-of-2026",
+        "title": "Elecmonkey 记忆中的 2026",
+        "date": "2026-12-30",
+        "description": "",
+        "tags": [],
+        "author": "Elecmonkey",
+        "locale": "zh",
+        "permalink": "/blog/impressions-of-2026",
+        "monthFolder": "202612",
+        "isDraft": false,
+        "isHidden": false,
+        "og": "impressions-of-2026.og.jpg",
+        "prevPost": {
+          "id": "orm-sql-ai-agent",
+          "title": "告别 ORM"
+        }
+      },
+      {
         "id": "orm-sql-ai-agent",
         "title": "告别 ORM",
         "date": "2026-10-26",
@@ -28,6 +46,10 @@ export const generatedHomeContentByLocale = {
         "prevPost": {
           "id": "web-stack-detector",
           "title": "Web Stack Detector，看看大厂大产品都在用什么技术栈"
+        },
+        "nextPost": {
+          "id": "impressions-of-2026",
+          "title": "Elecmonkey 记忆中的 2026"
         }
       },
       {
@@ -190,32 +212,6 @@ export const generatedHomeContentByLocale = {
         "nextPost": {
           "id": "bun-rust-rewrite",
           "title": "Bun 官方：PR #30412 - Rewrite Bun in Rust / #30683 - Remove .zig source files"
-        }
-      },
-      {
-        "id": "private-network-access",
-        "title": "Private Network Access / Local Network Access 问题",
-        "date": "2026-04-20",
-        "description": "Google Chrome 的安全模型牵着整个 Web 社区的鼻子走",
-        "tags": [
-          "Chrome",
-          "CORS",
-          "Web 安全"
-        ],
-        "author": "Elecmonkey",
-        "locale": "zh",
-        "permalink": "/blog/private-network-access",
-        "monthFolder": "202604",
-        "isDraft": false,
-        "isHidden": false,
-        "og": "private-network-access.og.jpg",
-        "prevPost": {
-          "id": "axios-xhr-and-fetch",
-          "title": "Axios 202603 投毒事件杂谈：CI 最佳实践、供应链安全与选型反思"
-        },
-        "nextPost": {
-          "id": "tanstack-npm-supply-chain-attack",
-          "title": "TanStack npm 包被通过 CI 缓存投毒事件复盘"
         }
       }
     ],
@@ -542,12 +538,30 @@ export const generatedHomeContentByLocale = {
       }
     ],
     "stats": {
-      "totalPosts": 44,
-      "latestUpdateDate": "2026-10-26"
+      "totalPosts": 45,
+      "latestUpdateDate": "2026-12-30"
     }
   },
   "en": {
     "recentPosts": [
+      {
+        "id": "impressions-of-2026",
+        "title": "2026 in Elecmonkey's Memory",
+        "date": "2026-12-30",
+        "description": "",
+        "tags": [],
+        "author": "Elecmonkey",
+        "locale": "en",
+        "permalink": "/en/blog/impressions-of-2026",
+        "monthFolder": "202612",
+        "isDraft": false,
+        "isHidden": false,
+        "og": "impressions-of-2026.og.jpg",
+        "prevPost": {
+          "id": "orm-sql-ai-agent",
+          "title": "Goodbye, ORM"
+        }
+      },
       {
         "id": "orm-sql-ai-agent",
         "title": "Goodbye, ORM",
@@ -571,6 +585,10 @@ export const generatedHomeContentByLocale = {
         "prevPost": {
           "id": "web-stack-detector",
           "title": "Web Stack Detector: What Tech Stacks Do Big Tech Products Use?"
+        },
+        "nextPost": {
+          "id": "impressions-of-2026",
+          "title": "2026 in Elecmonkey's Memory"
         }
       },
       {
@@ -733,32 +751,6 @@ export const generatedHomeContentByLocale = {
         "nextPost": {
           "id": "bun-rust-rewrite",
           "title": "Bun Team: PR #30412 - Rewrite Bun in Rust / #30683 - Remove .zig source files"
-        }
-      },
-      {
-        "id": "private-network-access",
-        "title": "Private Network Access / Local Network Access Issues",
-        "date": "2026-04-20",
-        "description": "Google Chrome's security model drags the entire Web community along by the nose",
-        "tags": [
-          "Chrome",
-          "CORS",
-          "Web Security"
-        ],
-        "author": "Elecmonkey",
-        "locale": "en",
-        "permalink": "/en/blog/private-network-access",
-        "monthFolder": "202604",
-        "isDraft": false,
-        "isHidden": false,
-        "og": "private-network-access.og.jpg",
-        "prevPost": {
-          "id": "axios-xhr-and-fetch",
-          "title": "Some Thoughts on the Axios 202603 Poisoning Incident: CI Best Practices, Supply Chain Security, and Selection Reflections"
-        },
-        "nextPost": {
-          "id": "tanstack-npm-supply-chain-attack",
-          "title": "A Review of the TanStack npm Package Poisoning via CI Cache"
         }
       }
     ],
@@ -1081,8 +1073,8 @@ export const generatedHomeContentByLocale = {
       }
     ],
     "stats": {
-      "totalPosts": 44,
-      "latestUpdateDate": "2026-10-26"
+      "totalPosts": 45,
+      "latestUpdateDate": "2026-12-30"
     }
   }
 } satisfies HomeContentByLocale;

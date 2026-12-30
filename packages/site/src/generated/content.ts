@@ -6,6 +6,24 @@ export const generatedContentByLocale = {
   "zh": {
     posts: [
       {
+        "id": "impressions-of-2026",
+        "title": "Elecmonkey 记忆中的 2026",
+        "date": "2026-12-30",
+        "description": "",
+        "tags": [],
+        "author": "Elecmonkey",
+        "locale": "zh",
+        "permalink": "/blog/impressions-of-2026",
+        "monthFolder": "202612",
+        "isDraft": false,
+        "isHidden": false,
+        "og": "impressions-of-2026.og.jpg",
+        "prevPost": {
+          "id": "orm-sql-ai-agent",
+          "title": "告别 ORM"
+        }
+      },
+      {
         "id": "orm-sql-ai-agent",
         "title": "告别 ORM",
         "date": "2026-10-26",
@@ -28,6 +46,10 @@ export const generatedContentByLocale = {
         "prevPost": {
           "id": "web-stack-detector",
           "title": "Web Stack Detector，看看大厂大产品都在用什么技术栈"
+        },
+        "nextPost": {
+          "id": "impressions-of-2026",
+          "title": "Elecmonkey 记忆中的 2026"
         }
       },
       {
@@ -1182,6 +1204,24 @@ export const generatedContentByLocale = {
     ],
     publicPosts: [
       {
+        "id": "impressions-of-2026",
+        "title": "Elecmonkey 记忆中的 2026",
+        "date": "2026-12-30",
+        "description": "",
+        "tags": [],
+        "author": "Elecmonkey",
+        "locale": "zh",
+        "permalink": "/blog/impressions-of-2026",
+        "monthFolder": "202612",
+        "isDraft": false,
+        "isHidden": false,
+        "og": "impressions-of-2026.og.jpg",
+        "prevPost": {
+          "id": "orm-sql-ai-agent",
+          "title": "告别 ORM"
+        }
+      },
+      {
         "id": "orm-sql-ai-agent",
         "title": "告别 ORM",
         "date": "2026-10-26",
@@ -1204,6 +1244,10 @@ export const generatedContentByLocale = {
         "prevPost": {
           "id": "web-stack-detector",
           "title": "Web Stack Detector，看看大厂大产品都在用什么技术栈"
+        },
+        "nextPost": {
+          "id": "impressions-of-2026",
+          "title": "Elecmonkey 记忆中的 2026"
         }
       },
       {
@@ -2357,6 +2401,7 @@ export const generatedContentByLocale = {
       },
     ],
     postHashes: {
+      "impressions-of-2026": { sourceHash: "sha256:c6896a453f82eca47701ebad8bcd4d74e9171029b803081290ccb72c44af381a", contentHash: "sha256:c3a08191917570d452bcb2dcb58b993a4aaec9256c0b60377bdcf1b4591720b5" },
       "orm-sql-ai-agent": { sourceHash: "sha256:5ec4ddca2f8a88577d092864d240a5191ef4e84f653d5341e01e3dd2f51adc41", contentHash: "sha256:50e0826ece0bb6dee77919a470ad9f4f65158d555a7d772195ae9730810728f8" },
       "web-stack-detector": { sourceHash: "sha256:04cec21597b3a31ed481e21a8bfc79873255761edc35ad317667487d5b5e42a6", contentHash: "sha256:48bf0c7e1313fcc8151581379e74838e34e388319dd6d4a9c5d5c46591a28ccf" },
       "vue-move-to-esm-only": { sourceHash: "sha256:147375f47fa81a00fb4c39bb3f376421167bf3363ca5556fb28a97d58711002c", contentHash: "sha256:2a6d61c96e61a8c60625201612e96f96d685b80cdb187b83de0e6176952347a6" },
@@ -2403,6 +2448,7 @@ export const generatedContentByLocale = {
       "mermaid-tutorial": { sourceHash: "sha256:0787ab65b77b5dbfda529f5b42aa50567aeac83d86ca55c283b4ec6bad64e4da", contentHash: "sha256:2ca2c99b34879c49e7179b670646d063298f8ef2c420d2cd7770a24dcaaa3e54" },
     },
     postLoaders: {
+      "impressions-of-2026": () => import('./posts/zh/impressions-of-2026'),
       "orm-sql-ai-agent": () => import('./posts/zh/orm-sql-ai-agent'),
       "web-stack-detector": () => import('./posts/zh/web-stack-detector'),
       "vue-move-to-esm-only": () => import('./posts/zh/vue-move-to-esm-only'),
@@ -2452,6 +2498,24 @@ export const generatedContentByLocale = {
   "en": {
     posts: [
       {
+        "id": "impressions-of-2026",
+        "title": "2026 in Elecmonkey's Memory",
+        "date": "2026-12-30",
+        "description": "",
+        "tags": [],
+        "author": "Elecmonkey",
+        "locale": "en",
+        "permalink": "/en/blog/impressions-of-2026",
+        "monthFolder": "202612",
+        "isDraft": false,
+        "isHidden": false,
+        "og": "impressions-of-2026.og.jpg",
+        "prevPost": {
+          "id": "orm-sql-ai-agent",
+          "title": "Goodbye, ORM"
+        }
+      },
+      {
         "id": "orm-sql-ai-agent",
         "title": "Goodbye, ORM",
         "date": "2026-10-26",
@@ -2474,6 +2538,10 @@ export const generatedContentByLocale = {
         "prevPost": {
           "id": "web-stack-detector",
           "title": "Web Stack Detector: What Tech Stacks Do Big Tech Products Use?"
+        },
+        "nextPost": {
+          "id": "impressions-of-2026",
+          "title": "2026 in Elecmonkey's Memory"
         }
       },
       {
@@ -3628,6 +3696,24 @@ export const generatedContentByLocale = {
     ],
     publicPosts: [
       {
+        "id": "impressions-of-2026",
+        "title": "2026 in Elecmonkey's Memory",
+        "date": "2026-12-30",
+        "description": "",
+        "tags": [],
+        "author": "Elecmonkey",
+        "locale": "en",
+        "permalink": "/en/blog/impressions-of-2026",
+        "monthFolder": "202612",
+        "isDraft": false,
+        "isHidden": false,
+        "og": "impressions-of-2026.og.jpg",
+        "prevPost": {
+          "id": "orm-sql-ai-agent",
+          "title": "Goodbye, ORM"
+        }
+      },
+      {
         "id": "orm-sql-ai-agent",
         "title": "Goodbye, ORM",
         "date": "2026-10-26",
@@ -3650,6 +3736,10 @@ export const generatedContentByLocale = {
         "prevPost": {
           "id": "web-stack-detector",
           "title": "Web Stack Detector: What Tech Stacks Do Big Tech Products Use?"
+        },
+        "nextPost": {
+          "id": "impressions-of-2026",
+          "title": "2026 in Elecmonkey's Memory"
         }
       },
       {
@@ -4803,6 +4893,7 @@ export const generatedContentByLocale = {
       },
     ],
     postHashes: {
+      "impressions-of-2026": { sourceHash: "sha256:e1d08a5b761955cceb9e935d3102d9996463272e5cbd0a4a03c03d56e0cd9f97", contentHash: "sha256:552c50ac55e7e56b09d60b0ae8dfb9eb6928a28d4e7e0be849105ecd275c9195" },
       "orm-sql-ai-agent": { sourceHash: "sha256:853aeb4b1a1ec1057a0fb76253fd4b638e6d25d227d6bcf99abc72b4c3931c18", contentHash: "sha256:14a21fe01558828586ce0ebbbf6428933f5316a9509a0aab47690014c3ce9103" },
       "web-stack-detector": { sourceHash: "sha256:6af37651616bd4290ea091081420d47202e465d22795c614301d78b5b067a497", contentHash: "sha256:fdb6841fbe8463c23d395400e4cfb3d186959ab5031d70e60c130ffb23f85593" },
       "vue-move-to-esm-only": { sourceHash: "sha256:4ab84719fb51dccd316817a04324f8a541d1f76e5e7e0aaf3474e69bf00389e7", contentHash: "sha256:0c98168e51ba7f47ee87602d3c4e9f17eb4167a30e2078ce9486b295ed02fb52" },
@@ -4849,6 +4940,7 @@ export const generatedContentByLocale = {
       "mermaid-tutorial": { sourceHash: "sha256:7506c24ee460c61b132a1cfdf39e4e4a304c73b3fef04c0307bedc293fb13a2b", contentHash: "sha256:4edc8920a45f04382e2bfd3ac29c40670aa1f7c8c7b39dc52d52a1eb59362e0b" },
     },
     postLoaders: {
+      "impressions-of-2026": () => import('./posts/en/impressions-of-2026'),
       "orm-sql-ai-agent": () => import('./posts/en/orm-sql-ai-agent'),
       "web-stack-detector": () => import('./posts/en/web-stack-detector'),
       "vue-move-to-esm-only": () => import('./posts/en/vue-move-to-esm-only'),

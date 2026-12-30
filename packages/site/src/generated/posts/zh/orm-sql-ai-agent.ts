@@ -68,5 +68,9 @@ export const post = {
   "prevPost": {
     "id": "web-stack-detector",
     "title": "Web Stack Detector，看看大厂大产品都在用什么技术栈"
+  },
+  "nextPost": {
+    "id": "impressions-of-2026",
+    "title": "Elecmonkey 记忆中的 2026"
   }
 } satisfies PostData;

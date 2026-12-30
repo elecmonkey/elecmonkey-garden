@@ -68,5 +68,9 @@ export const post = {
   "prevPost": {
     "id": "web-stack-detector",
     "title": "Web Stack Detector: What Tech Stacks Do Big Tech Products Use?"
+  },
+  "nextPost": {
+    "id": "impressions-of-2026",
+    "title": "2026 in Elecmonkey's Memory"
   }
 } satisfies PostData;
