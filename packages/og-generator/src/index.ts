@@ -6,7 +6,7 @@ import sharp from 'sharp';
 export type OgPost = {
   locale: 'zh' | 'en';
   title: string;
-  description: string;
+  description?: string;
 };
 
 export type OgOptions = {
@@ -191,17 +191,15 @@ export async function generateOgImage(post: OgPost, options: OgOptions = {}) {
     );
   }
 
+  const description = (post.description ?? '').trim();
   let descriptionSize = 30;
-  let descriptionLines = wrap(
-    post.description,
-    DESCRIPTION_WIDTH,
-    descriptionSize,
-    400,
-  );
+  let descriptionLines = description
+    ? wrap(description, DESCRIPTION_WIDTH, descriptionSize, 400)
+    : [];
   while (descriptionLines.length > 2 && descriptionSize > 20) {
     descriptionSize -= 1;
     descriptionLines = wrap(
-      post.description,
+      description,
       DESCRIPTION_WIDTH,
       descriptionSize,
       400,
@@ -212,8 +210,15 @@ export async function generateOgImage(post: OgPost, options: OgOptions = {}) {
     throw new Error('Description is too long for this OG layout.');
   }
 
-  const titleTop = 268;
   const titleLineHeight = titleSize * 1.18;
+  const titleTop =
+    descriptionLines.length > 0
+      ? 268
+      : Math.round(
+          350 -
+            ((titleLines.length - 1) * titleLineHeight + titleSize * 0.72) / 2 +
+            titleSize * 0.72,
+        );
   const descriptionTop =
     titleLines.length === 1
       ? titleTop + 96

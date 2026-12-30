@@ -22,6 +22,8 @@ export interface PostCardProps {
 export default function PostCard({ post }: PostCardProps) {
   const locale = post.locale ?? 'zh';
   const pinned = post.pinned === true || post.pinned === 'true';
+  const hasDescription = Boolean(post.description?.trim());
+  const hasTags = post.tags.length > 0;
   const articleRef = useRef<HTMLElement>(null);
   const hoverTimerRef = useRef<number | null>(null);
 
@@ -125,7 +127,11 @@ export default function PostCard({ post }: PostCardProps) {
           </h3>
         </Link>
 
-        <p className="text-muted-foreground text-sm mb-3 flex items-center gap-4">
+        <p
+          className={`text-muted-foreground text-sm flex items-center gap-4 ${
+            hasDescription || hasTags ? 'mb-3' : ''
+          }`}
+        >
           <span className="flex items-center gap-1">
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -168,23 +174,31 @@ export default function PostCard({ post }: PostCardProps) {
           )}
         </p>
 
-        <p className="text-card-foreground/80 mb-4 line-clamp-2">
-          {post.description}
-        </p>
+        {hasDescription && (
+          <p
+            className={`text-card-foreground/80 line-clamp-2 ${
+              hasTags ? 'mb-4' : ''
+            }`}
+          >
+            {post.description}
+          </p>
+        )}
 
-        <div className="flex flex-wrap gap-2">
-          {post.tags.map((tag: string) => (
-            <Link
-              key={tag}
-              href={getTagPath(tag, locale)}
-              className="bg-muted/50 hover:bg-primary/10 text-muted-foreground hover:text-primary px-2.5 py-1 rounded text-xs transition-all"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {tag}
-            </Link>
-          ))}
-        </div>
+        {hasTags && (
+          <div className="flex flex-wrap gap-2">
+            {post.tags.map((tag: string) => (
+              <Link
+                key={tag}
+                href={getTagPath(tag, locale)}
+                className="bg-muted/50 hover:bg-primary/10 text-muted-foreground hover:text-primary px-2.5 py-1 rounded text-xs transition-all"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {tag}
+              </Link>
+            ))}
+          </div>
+        )}
       </div>
     </article>
   );

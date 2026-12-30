@@ -42,10 +42,14 @@ async function readPost(
       }
       return value.trim();
     }
+    const rawDescription = fields.description;
+    if (rawDescription !== undefined && typeof rawDescription !== 'string') {
+      throw new Error(`Frontmatter description must be a string: ${file}`);
+    }
     return {
       locale,
       title: field('title'),
-      description: field('description'),
+      description: (rawDescription ?? '').trim(),
     };
   }
   throw new Error(`Article not found for ${locale}: ${slug}`);

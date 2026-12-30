@@ -217,19 +217,21 @@ export default function BlogPost({ locale = 'zh', params }: Props) {
                   </span>
                 )}
               </p>
-              <div className="flex flex-wrap gap-2 mt-4">
-                {post.tags.map((tag: string) => (
-                  <Link
-                    key={tag}
-                    href={getTagPath(tag, locale)}
-                    className="bg-muted hover:bg-muted/80 text-muted-foreground px-2 py-1 rounded-md text-xs transition-colors no-underline"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    {tag}
-                  </Link>
-                ))}
-              </div>
+              {post.tags.length > 0 && (
+                <div className="flex flex-wrap gap-2 mt-4">
+                  {post.tags.map((tag: string) => (
+                    <Link
+                      key={tag}
+                      href={getTagPath(tag, locale)}
+                      className="bg-muted hover:bg-muted/80 text-muted-foreground px-2 py-1 rounded-md text-xs transition-colors no-underline"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {tag}
+                    </Link>
+                  ))}
+                </div>
+              )}
             </header>
 
             {articleNode}

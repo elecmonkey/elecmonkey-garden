@@ -104,15 +104,17 @@ export default function SearchResultCard({
             {highlightKeyword(matches.content.excerpt, keyword)}
           </p>
         ) : (
-          <p className="text-card-foreground/80 mb-4 line-clamp-2">
-            {matches.description
-              ? highlightKeyword(post.description, keyword)
-              : post.description}
-          </p>
+          post.description.trim() && (
+            <p className="text-card-foreground/80 mb-4 line-clamp-2">
+              {matches.description
+                ? highlightKeyword(post.description, keyword)
+                : post.description}
+            </p>
+          )
         )}
 
         {/* 匹配信息 */}
-        <div className="mb-4 text-sm">
+        <div className={`${post.tags.length > 0 ? 'mb-4' : ''} text-sm`}>
           <p className="text-muted-foreground">
             {dictionary.search.matchedIn}
             <span className="space-x-2 ml-2">
@@ -141,26 +143,28 @@ export default function SearchResultCard({
         </div>
 
         {/* 匹配标签 */}
-        <div className="flex flex-wrap gap-2">
-          {post.tags.map((tag: string) => {
-            const isMatched = matches.tags.includes(tag);
-            return (
-              <Link
-                key={tag}
-                href={getTagPath(tag, locale)}
-                className={`${
-                  isMatched
-                    ? 'bg-highlight-red text-red-800'
-                    : 'bg-muted/50 hover:bg-primary/10 text-muted-foreground hover:text-primary'
-                } px-2.5 py-1 rounded text-xs transition-all`}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {isMatched ? highlightKeyword(tag, keyword) : tag}
-              </Link>
-            );
-          })}
-        </div>
+        {post.tags.length > 0 && (
+          <div className="flex flex-wrap gap-2">
+            {post.tags.map((tag: string) => {
+              const isMatched = matches.tags.includes(tag);
+              return (
+                <Link
+                  key={tag}
+                  href={getTagPath(tag, locale)}
+                  className={`${
+                    isMatched
+                      ? 'bg-highlight-red text-red-800'
+                      : 'bg-muted/50 hover:bg-primary/10 text-muted-foreground hover:text-primary'
+                  } px-2.5 py-1 rounded text-xs transition-all`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {isMatched ? highlightKeyword(tag, keyword) : tag}
+                </Link>
+              );
+            })}
+          </div>
+        )}
       </div>
     </article>
   );
