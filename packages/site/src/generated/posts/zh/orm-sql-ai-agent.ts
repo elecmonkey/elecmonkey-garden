@@ -71,6 +71,6 @@ export const post = {
   },
   "nextPost": {
     "id": "impressions-of-2026",
-    "title": "Elecmonkey 记忆中的 2026"
+    "title": "我记忆中的 2026"
   }
 } satisfies PostData;

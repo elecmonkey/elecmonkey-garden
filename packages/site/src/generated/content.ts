@@ -7,7 +7,7 @@ export const generatedContentByLocale = {
     posts: [
       {
         "id": "impressions-of-2026",
-        "title": "Elecmonkey 记忆中的 2026",
+        "title": "我记忆中的 2026",
         "date": "2026-12-30",
         "description": "",
         "tags": [],
@@ -49,7 +49,7 @@ export const generatedContentByLocale = {
         },
         "nextPost": {
           "id": "impressions-of-2026",
-          "title": "Elecmonkey 记忆中的 2026"
+          "title": "我记忆中的 2026"
         }
       },
       {
@@ -1205,7 +1205,7 @@ export const generatedContentByLocale = {
     publicPosts: [
       {
         "id": "impressions-of-2026",
-        "title": "Elecmonkey 记忆中的 2026",
+        "title": "我记忆中的 2026",
         "date": "2026-12-30",
         "description": "",
         "tags": [],
@@ -1247,7 +1247,7 @@ export const generatedContentByLocale = {
         },
         "nextPost": {
           "id": "impressions-of-2026",
-          "title": "Elecmonkey 记忆中的 2026"
+          "title": "我记忆中的 2026"
         }
       },
       {
@@ -2401,7 +2401,7 @@ export const generatedContentByLocale = {
       },
     ],
     postHashes: {
-      "impressions-of-2026": { sourceHash: "sha256:c6896a453f82eca47701ebad8bcd4d74e9171029b803081290ccb72c44af381a", contentHash: "sha256:c3a08191917570d452bcb2dcb58b993a4aaec9256c0b60377bdcf1b4591720b5" },
+      "impressions-of-2026": { sourceHash: "sha256:3c5c45de1945e3ce06fa3631552c6a4cedb8587c68747f58c19bc02829bfa031", contentHash: "sha256:9ec7bd64d4094bf7659aa955e3fa1dca55816576e59b64b372465d36ab2a3249" },
       "orm-sql-ai-agent": { sourceHash: "sha256:5ec4ddca2f8a88577d092864d240a5191ef4e84f653d5341e01e3dd2f51adc41", contentHash: "sha256:50e0826ece0bb6dee77919a470ad9f4f65158d555a7d772195ae9730810728f8" },
       "web-stack-detector": { sourceHash: "sha256:04cec21597b3a31ed481e21a8bfc79873255761edc35ad317667487d5b5e42a6", contentHash: "sha256:48bf0c7e1313fcc8151581379e74838e34e388319dd6d4a9c5d5c46591a28ccf" },
       "vue-move-to-esm-only": { sourceHash: "sha256:147375f47fa81a00fb4c39bb3f376421167bf3363ca5556fb28a97d58711002c", contentHash: "sha256:2a6d61c96e61a8c60625201612e96f96d685b80cdb187b83de0e6176952347a6" },
@@ -2499,7 +2499,7 @@ export const generatedContentByLocale = {
     posts: [
       {
         "id": "impressions-of-2026",
-        "title": "2026 in Elecmonkey's Memory",
+        "title": "2026 in My Memory",
         "date": "2026-12-30",
         "description": "",
         "tags": [],
@@ -2541,7 +2541,7 @@ export const generatedContentByLocale = {
         },
         "nextPost": {
           "id": "impressions-of-2026",
-          "title": "2026 in Elecmonkey's Memory"
+          "title": "2026 in My Memory"
         }
       },
       {
@@ -3697,7 +3697,7 @@ export const generatedContentByLocale = {
     publicPosts: [
       {
         "id": "impressions-of-2026",
-        "title": "2026 in Elecmonkey's Memory",
+        "title": "2026 in My Memory",
         "date": "2026-12-30",
         "description": "",
         "tags": [],
@@ -3739,7 +3739,7 @@ export const generatedContentByLocale = {
         },
         "nextPost": {
           "id": "impressions-of-2026",
-          "title": "2026 in Elecmonkey's Memory"
+          "title": "2026 in My Memory"
         }
       },
       {
@@ -4893,7 +4893,7 @@ export const generatedContentByLocale = {
       },
     ],
     postHashes: {
-      "impressions-of-2026": { sourceHash: "sha256:e1d08a5b761955cceb9e935d3102d9996463272e5cbd0a4a03c03d56e0cd9f97", contentHash: "sha256:552c50ac55e7e56b09d60b0ae8dfb9eb6928a28d4e7e0be849105ecd275c9195" },
+      "impressions-of-2026": { sourceHash: "sha256:2529d4d6d63b4cd51e1dfbd89667d68e53f71d69ac3855418676dd52ed3afeb4", contentHash: "sha256:ec46fea450f9e7e3898d3fc4c50f4119e3fd8f3dcd5ca8e434b1f304e9b76ea5" },
       "orm-sql-ai-agent": { sourceHash: "sha256:853aeb4b1a1ec1057a0fb76253fd4b638e6d25d227d6bcf99abc72b4c3931c18", contentHash: "sha256:14a21fe01558828586ce0ebbbf6428933f5316a9509a0aab47690014c3ce9103" },
       "web-stack-detector": { sourceHash: "sha256:6af37651616bd4290ea091081420d47202e465d22795c614301d78b5b067a497", contentHash: "sha256:fdb6841fbe8463c23d395400e4cfb3d186959ab5031d70e60c130ffb23f85593" },
       "vue-move-to-esm-only": { sourceHash: "sha256:4ab84719fb51dccd316817a04324f8a541d1f76e5e7e0aaf3474e69bf00389e7", contentHash: "sha256:0c98168e51ba7f47ee87602d3c4e9f17eb4167a30e2078ce9486b295ed02fb52" },

@@ -7,7 +7,7 @@ export const generatedHomeContentByLocale = {
     "recentPosts": [
       {
         "id": "impressions-of-2026",
-        "title": "Elecmonkey 记忆中的 2026",
+        "title": "我记忆中的 2026",
         "date": "2026-12-30",
         "description": "",
         "tags": [],
@@ -49,7 +49,7 @@ export const generatedHomeContentByLocale = {
         },
         "nextPost": {
           "id": "impressions-of-2026",
-          "title": "Elecmonkey 记忆中的 2026"
+          "title": "我记忆中的 2026"
         }
       },
       {
@@ -546,7 +546,7 @@ export const generatedHomeContentByLocale = {
     "recentPosts": [
       {
         "id": "impressions-of-2026",
-        "title": "2026 in Elecmonkey's Memory",
+        "title": "2026 in My Memory",
         "date": "2026-12-30",
         "description": "",
         "tags": [],
@@ -588,7 +588,7 @@ export const generatedHomeContentByLocale = {
         },
         "nextPost": {
           "id": "impressions-of-2026",
-          "title": "2026 in Elecmonkey's Memory"
+          "title": "2026 in My Memory"
         }
       },
       {

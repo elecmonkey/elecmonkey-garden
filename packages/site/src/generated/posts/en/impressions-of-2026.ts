@@ -2,15 +2,15 @@
 
 import type { PostData } from '@/lib/api';
 
-export const postSourceHash = "sha256:e1d08a5b761955cceb9e935d3102d9996463272e5cbd0a4a03c03d56e0cd9f97";
-export const postContentHash = "sha256:552c50ac55e7e56b09d60b0ae8dfb9eb6928a28d4e7e0be849105ecd275c9195";
+export const postSourceHash = "sha256:2529d4d6d63b4cd51e1dfbd89667d68e53f71d69ac3855418676dd52ed3afeb4";
+export const postContentHash = "sha256:ec46fea450f9e7e3898d3fc4c50f4119e3fd8f3dcd5ca8e434b1f304e9b76ea5";
 
 export const post = {
   "id": "impressions-of-2026",
   "content": "\n- ByteDance released **Seedance 2.0** (2026.02)\n- **Artemis II** completed its crewed lunar flyby (2026.04)\n- **Zhang Xuefeng** passed away (2026.03); **Liu Huan** passed away (2026.09); **Warren Buffett** passed away (2026.12); **Tan Qindong** passed away (2026.12)\n- U.S. forces captured **Nicolás Maduro** (2026.01); a U.S.–Israeli strike killed **Ali Khamenei** (2026.02); the **Strait of Hormuz crisis** erupted (2026.03); U.S. forces launched airstrikes on **Cuba** (2026.12)\n- The **Pinglu Canal** opened to navigation (2026.09)\n- **SpaceX** set the record for the largest IPO in history (2026.06); **Anthropic** broke it months later (2026.11)\n- Anthropic mathematician Levent Alpöge proved the **Riemann Hypothesis** (2026.11); OpenAI proved finite-time blow-up for the **Navier–Stokes equations** (2026.09); OpenAI proved the **BSD conjecture** (2026.12)\n- Jarred Sumner rewrote **Bun** in Rust (2026.05)\n",
   "html": "<ul>\n<li>ByteDance released <strong>Seedance 2.0</strong> (2026.02)</li>\n<li><strong>Artemis II</strong> completed its crewed lunar flyby (2026.04)</li>\n<li><strong>Zhang Xuefeng</strong> passed away (2026.03); <strong>Liu Huan</strong> passed away (2026.09); <strong>Warren Buffett</strong> passed away (2026.12); <strong>Tan Qindong</strong> passed away (2026.12)</li>\n<li>U.S. forces captured <strong>Nicolás Maduro</strong> (2026.01); a U.S.–Israeli strike killed <strong>Ali Khamenei</strong> (2026.02); the <strong>Strait of Hormuz crisis</strong> erupted (2026.03); U.S. forces launched airstrikes on <strong>Cuba</strong> (2026.12)</li>\n<li>The <strong>Pinglu Canal</strong> opened to navigation (2026.09)</li>\n<li><strong>SpaceX</strong> set the record for the largest IPO in history (2026.06); <strong>Anthropic</strong> broke it months later (2026.11)</li>\n<li>Anthropic mathematician Levent Alpöge proved the <strong>Riemann Hypothesis</strong> (2026.11); OpenAI proved finite-time blow-up for the <strong>Navier–Stokes equations</strong> (2026.09); OpenAI proved the <strong>BSD conjecture</strong> (2026.12)</li>\n<li>Jarred Sumner rewrote <strong>Bun</strong> in Rust (2026.05)</li>\n</ul>\n",
   "islands": [],
-  "title": "2026 in Elecmonkey's Memory",
+  "title": "2026 in My Memory",
   "date": "2026-12-30",
   "description": "",
   "tags": [],

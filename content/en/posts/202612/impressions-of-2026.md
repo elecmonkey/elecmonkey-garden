@@ -1,5 +1,5 @@
 ---
-title: "2026 in Elecmonkey's Memory"
+title: '2026 in My Memory'
 date: '2026-12-30'
 description: ''
 tags: []

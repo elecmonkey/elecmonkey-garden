@@ -2,15 +2,15 @@
 
 import type { PostData } from '@/lib/api';
 
-export const postSourceHash = "sha256:c6896a453f82eca47701ebad8bcd4d74e9171029b803081290ccb72c44af381a";
-export const postContentHash = "sha256:c3a08191917570d452bcb2dcb58b993a4aaec9256c0b60377bdcf1b4591720b5";
+export const postSourceHash = "sha256:3c5c45de1945e3ce06fa3631552c6a4cedb8587c68747f58c19bc02829bfa031";
+export const postContentHash = "sha256:9ec7bd64d4094bf7659aa955e3fa1dca55816576e59b64b372465d36ab2a3249";
 
 export const post = {
   "id": "impressions-of-2026",
   "content": "\n- 字节跳动发布 **Seedance 2.0**（2026.02）\n- **Artemis II** 载人绕月（2026.04）\n- **张雪峰**去世（2026.03）；**刘欢**去世（2026.09）；**巴菲特**去世（2026.12）；**谭秦东**去世（2026.12）\n- 美军逮捕**马杜罗**（2026.01）；美以斩首**哈梅内伊**（2026.02）；**霍尔木兹海峡危机**爆发（2026.03）；美军空袭**古巴**（2026.12）\n- **平陆运河**建成通航（2026.09）\n- **SpaceX** 创下当时史上最大 IPO 纪录（2026.06）；**Anthropic** 刷新史上最大 IPO 纪录（2026.11）\n- Anthropic 的数学家 Levent Alpöge 证明了**黎曼猜想**（2026.11）；OpenAI 证明了 **N-S 方程**存在有限时间爆破（2026.09）；OpenAI 证明了 **BSD 猜想**（2026.12）\n- Jarred Sumner 用 Rust 重写 **Bun**（2026.05）\n",
   "html": "<ul>\n<li>字节跳动发布 <strong>Seedance 2.0</strong>（2026.02）</li>\n<li><strong>Artemis II</strong> 载人绕月（2026.04）</li>\n<li><strong>张雪峰</strong>去世（2026.03）；<strong>刘欢</strong>去世（2026.09）；<strong>巴菲特</strong>去世（2026.12）；<strong>谭秦东</strong>去世（2026.12）</li>\n<li>美军逮捕<strong>马杜罗</strong>（2026.01）；美以斩首<strong>哈梅内伊</strong>（2026.02）；<strong>霍尔木兹海峡危机</strong>爆发（2026.03）；美军空袭<strong>古巴</strong>（2026.12）</li>\n<li><strong>平陆运河</strong>建成通航（2026.09）</li>\n<li><strong>SpaceX</strong> 创下当时史上最大 IPO 纪录（2026.06）；<strong>Anthropic</strong> 刷新史上最大 IPO 纪录（2026.11）</li>\n<li>Anthropic 的数学家 Levent Alpöge 证明了<strong>黎曼猜想</strong>（2026.11）；OpenAI 证明了 <strong>N-S 方程</strong>存在有限时间爆破（2026.09）；OpenAI 证明了 <strong>BSD 猜想</strong>（2026.12）</li>\n<li>Jarred Sumner 用 Rust 重写 <strong>Bun</strong>（2026.05）</li>\n</ul>\n",
   "islands": [],
-  "title": "Elecmonkey 记忆中的 2026",
+  "title": "我记忆中的 2026",
   "date": "2026-12-30",
   "description": "",
   "tags": [],

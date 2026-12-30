@@ -71,6 +71,6 @@ export const post = {
   },
   "nextPost": {
     "id": "impressions-of-2026",
-    "title": "2026 in Elecmonkey's Memory"
+    "title": "2026 in My Memory"
   }
 } satisfies PostData;
