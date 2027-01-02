@@ -10,14 +10,21 @@ export default function AnalyticsScript() {
       return;
     }
 
-    const script = document.createElement('script');
-    script.src = 'https://lh.elecmonkey.com/script.js';
-    script.defer = true;
-    script.dataset.websiteId = '703c2fe3-1b54-4a32-8503-37976cbed672';
-    document.head.appendChild(script);
+    const umami = document.createElement('script');
+    umami.src = 'https://lh.elecmonkey.com/script.js';
+    umami.defer = true;
+    umami.dataset.websiteId = '703c2fe3-1b54-4a32-8503-37976cbed672';
+
+    const ato = document.createElement('script');
+    ato.src = 'https://ato.elecmonkey.com/ato.js';
+    ato.defer = true;
+    ato.dataset.site = '703c2fe3-1b54-4a32-8503-37976cbed672';
+
+    document.head.append(umami, ato);
 
     return () => {
-      script.remove();
+      umami.remove();
+      ato.remove();
     };
   }, []);
 
