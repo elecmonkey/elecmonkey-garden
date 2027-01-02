@@ -86,6 +86,20 @@ export default function AboutPage({ locale = 'zh' }: { locale?: Locale }) {
                   aria-hidden="true"
                 />
               </a>
+              <a
+                href={isEnglish ? 'https://moseangle.space/en/' : 'https://moseangle.space/'}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex max-w-full items-center gap-2 border border-border bg-background px-3 py-2 text-base font-medium text-foreground transition-colors hover:border-foreground/30 hover:bg-muted/60"
+              >
+                <span className="truncate">
+                  {isEnglish ? 'Xueyao Pavilion' : '雪遥亭'}
+                </span>
+                <ExternalLink
+                  className="h-4 w-4 shrink-0 text-muted-foreground"
+                  aria-hidden="true"
+                />
+              </a>
             </div>
           </div>
         </section>
